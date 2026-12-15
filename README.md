@@ -8,11 +8,15 @@
    ```bash
    python3 target_server.py
 2. **Tab 2 — Khởi chạy ứng dụng xử lý HTTP (cổng 8080):**
+   ```bash
    python3 proxy_app.py
-3. **Tab 3 — Gửi request kiểm thử bằng python3:**
+4. **Tab 3 — Gửi request kiểm thử bằng python3:**
    3.1. **Kịch bản 1 — Request GET có tham số query (200 OK):**
+   ```bash
     python3 -c 'import urllib.request; r = urllib.request.urlopen"http://127.0.0.1:8080/items?id=10&role=student" print("HTTP:", r.status, r.reason); print("\n".join(f"{k}: {v}" for k, v in r.headers.items())); print("\n" + r.read().decode("utf-8"))'
-   3.2. **Kịch bản 2 — Request POST gửi JSON body (200 OK):**
+
+ 3.2. **Kịch bản 2 — Request POST gửi JSON body (200 OK):**
+   ```bash
     python3 - << 'EOF'
 import urllib.request
 
@@ -32,6 +36,7 @@ with urllib.request.urlopen(req) as resp:
     print(resp.read().decode("utf-8", errors="replace"))
 EOF
 3.3. **Kịch bản 3 — Request bất thường chứa ../ bị chặn (403 Forbidden):**
+```bash
   python3 - << 'EOF'
 import urllib.error
 import urllib.request
