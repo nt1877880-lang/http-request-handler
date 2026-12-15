@@ -10,7 +10,7 @@
 2. **Tab 2 — Khởi chạy ứng dụng xử lý HTTP (cổng 8080):**
    ```bash
    python3 proxy_app.py
-4. **Tab 3 — Gửi request kiểm thử bằng python3:**
+3. **Tab 3 — Gửi request kiểm thử bằng python3:**
    
    3.1. **Kịch bản 1 — Request GET có tham số query (200 OK):**
    ```bash
