@@ -12,10 +12,10 @@
    python3 proxy_app.py
 3. **Tab 3 — Gửi request kiểm thử bằng python3:**
    
-   3.1. **Kịch bản 1 — Request GET có tham số query (200 OK):**
+ 3.1. **Kịch bản 1 — Request GET có tham số query (200 OK):**
    ```bash
     python3 -c 'import urllib.request; r = urllib.request.urlopen"http://127.0.0.1:8080/items?id=10&role=student" print("HTTP:", r.status, r.reason); print("\n".join(f"{k}: {v}" for k, v in r.headers.items())); print("\n" + r.read().decode("utf-8"))'
-
+```
  3.2. **Kịch bản 2 — Request POST gửi JSON body (200 OK):**
    ```bash
     python3 - << 'EOF'
