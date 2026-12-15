@@ -35,6 +35,7 @@ with urllib.request.urlopen(req) as resp:
     print()
     print(resp.read().decode("utf-8", errors="replace"))
 EOF
+```
 3.3. **Kịch bản 3 — Request bất thường chứa ../ bị chặn (403 Forbidden):**
 ```bash
   python3 - << 'EOF'
